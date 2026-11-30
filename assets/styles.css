@@ -620,3 +620,8 @@ a:active,button:active,summary:active,[role=button]:active{opacity:.7;transition
   .knopf:active,.knopf-um:active,.bahn:active,.bahnen.an .bahn:active,.planung-zeile:active,.weiter-zeile:active,.filter button:active,.chip:active,
   .burger:active,.zu:active,.messleiste a:active,.drop a:active,.partner a:active,.nav > a:active,.mm-innen a:active{transform:none;opacity:.7}
 }
+
+/* Erstellt von HandwerksManufaktur (30.11.2026) */
+.fuss-unten nav{align-items:center;flex-wrap:wrap;row-gap:0}
+.fuss .erstellt-von{font-size:14px;letter-spacing:.01em;color:#a8a294;--ev-text:#fff}
+.fuss .erstellt-von:hover{color:#e7e2d7}
